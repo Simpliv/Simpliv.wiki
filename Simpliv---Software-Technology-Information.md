@@ -4,10 +4,10 @@ What are the courses included in Simpliv platform
 Simpliv covers and provide online courses for a range of industries & business professionals including the topics-
 
     Development
-    [IT & Software](https://www.simpliv.com)
+    IT & Software
     Marketing
     Professional Development
-    [Computer Programming Languages](https://www.simpliv.com)
+    Computer Programming Languages
     Manufacturing & design
     Information & Cyber Security
     Web Graphics
